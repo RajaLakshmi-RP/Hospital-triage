@@ -1,0 +1,4 @@
+node_modules
+.env
+backend/*.db  # Ignore SQLite file if you want
+frontend/build

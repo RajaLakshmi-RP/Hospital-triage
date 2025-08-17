@@ -1,0 +1,210 @@
+{
+  "categories": [
+    {
+      "id": "cardio",
+      "label": "Cardiology / Chest",
+      "symptoms": [
+        { "id": "chest_pain", "label": "Chest pain / pressure", "dept": "Cardiology", "default_triage": "Urgent" },
+        { "id": "palpitations", "label": "Palpitations / irregular heartbeat", "dept": "Cardiology", "default_triage": "Routine" },
+        { "id": "syncope", "label": "Fainting / syncope", "dept": "Cardiology", "default_triage": "Urgent" },
+        { "id": "leg_swelling", "label": "New leg swelling", "dept": "Cardiology", "default_triage": "Routine" }
+      ]
+    },
+    {
+      "id": "resp",
+      "label": "Respiratory / Lungs",
+      "symptoms": [
+        { "id": "short_breath", "label": "Shortness of breath (noisy, at rest)", "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "cough", "label": "Cough", "dept": "Pulmonology", "default_triage": "Routine" },
+        { "id": "wheeze", "label": "Wheezing", "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "hemoptysis", "label": "Coughing blood", "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "low_spo2", "label": "Low oxygen (SpO2 ≤ 92%)", "dept": "Pulmonology", "default_triage": "Emergency" }
+      ]
+    },
+    {
+      "id": "neuro",
+      "label": "Neurology / Brain",
+      "symptoms": [
+        { "id": "headache", "label": "Headache", "dept": "Neurology", "default_triage": "Routine" },
+        { "id": "stroke_signs", "label": "Face droop / slurred speech / weakness one side", "dept": "Neurology", "default_triage": "Emergency" },
+        { "id": "seizure", "label": "Seizure", "dept": "Neurology", "default_triage": "Emergency" },
+        { "id": "confusion_acute", "label": "Acute confusion", "dept": "Neurology", "default_triage": "Urgent" },
+        { "id": "head_injury", "label": "Recent head injury", "dept": "Neurology", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "gi",
+      "label": "Gastrointestinal",
+      "symptoms": [
+        { "id": "abdominal_pain", "label": "Abdominal pain", "dept": "Gastroenterology", "default_triage": "Routine" },
+        { "id": "vomiting", "label": "Vomiting", "dept": "Gastroenterology", "default_triage": "Routine" },
+        { "id": "vomiting_blood", "label": "Vomiting blood", "dept": "Gastroenterology", "default_triage": "Emergency" },
+        { "id": "black_stools", "label": "Black / tarry stools", "dept": "Gastroenterology", "default_triage": "Urgent" },
+        { "id": "diarrhea_bloody", "label": "Bloody diarrhea", "dept": "Gastroenterology", "default_triage": "Urgent" },
+        { "id": "constipation_severe", "label": "Severe constipation", "dept": "Gastroenterology", "default_triage": "Routine" },
+        { "id": "jaundice", "label": "Yellow eyes/skin (jaundice)", "dept": "Gastroenterology", "default_triage": "Urgent" },
+        { "id": "rlq_pain_fever", "label": "Right-lower abdominal pain + fever", "dept": "Gastroenterology", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "derm",
+      "label": "Dermatology / Skin",
+      "symptoms": [
+        { "id": "rash", "label": "Rash", "dept": "Dermatology", "default_triage": "Routine" },
+        { "id": "cellulitis", "label": "Red, hot, swollen skin (cellulitis)", "dept": "Dermatology", "default_triage": "Urgent" },
+        { "id": "wound_infected", "label": "Wound with pus / infection", "dept": "Dermatology", "default_triage": "Urgent" },
+        { "id": "allergic_swelling", "label": "Swelling of lips/tongue or hives (allergic)", "dept": "Dermatology", "default_triage": "Emergency" },
+        { "id": "burn_minor", "label": "Minor burn", "dept": "Dermatology", "default_triage": "Routine" },
+        { "id": "burn_severe", "label": "Severe/large-area burn", "dept": "Dermatology", "default_triage": "Emergency" }
+      ]
+    },
+    {
+      "id": "oph",
+      "label": "Ophthalmology / Eyes",
+      "symptoms": [
+        { "id": "eye_pain", "label": "Eye pain / redness", "dept": "Ophthalmology", "default_triage": "Urgent" },
+        { "id": "vision_loss", "label": "Sudden vision loss", "dept": "Ophthalmology", "default_triage": "Emergency" },
+        { "id": "flashes_floaters", "label": "Flashes / floaters", "dept": "Ophthalmology", "default_triage": "Urgent" },
+        { "id": "chemical_eye", "label": "Chemical in eye", "dept": "Ophthalmology", "default_triage": "Emergency" }
+      ]
+    },
+    {
+      "id": "ent",
+      "label": "ENT / Throat / Ear / Nose",
+      "symptoms": [
+        { "id": "sore_throat", "label": "Sore throat", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "ear_pain", "label": "Ear pain", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "sinus_pain", "label": "Sinus pain / congestion", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "nosebleed_severe", "label": "Severe nosebleed", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "dental_abscess", "label": "Dental abscess", "dept": "Internal", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "uro",
+      "label": "Urology / Urinary",
+      "symptoms": [
+        { "id": "burning_urination", "label": "Burning urination / frequency", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "flank_pain_fever", "label": "Flank pain + fever", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "urinary_retention", "label": "Unable to pass urine", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "hematuria", "label": "Blood in urine", "dept": "Internal", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "obgyn",
+      "label": "OB/GYN",
+      "symptoms": [
+        { "id": "pregnancy_bleeding", "label": "Pregnancy with bleeding", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "pregnancy_abdominal_pain", "label": "Pregnancy with abdominal pain", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "pelvic_pain_fever", "label": "Pelvic pain + fever", "dept": "Internal", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "msk",
+      "label": "Musculoskeletal",
+      "symptoms": [
+        { "id": "back_pain", "label": "Back pain (non-traumatic)", "dept": "Family Medicine", "default_triage": "Routine" },
+        { "id": "joint_pain_swelling", "label": "Joint pain + swelling", "dept": "Family Medicine", "default_triage": "Routine" },
+        { "id": "fracture_suspected", "label": "Possible fracture (post-injury)", "dept": "Family Medicine", "default_triage": "Urgent" },
+        { "id": "sprain_strain", "label": "Sprain / strain", "dept": "Family Medicine", "default_triage": "Routine" }
+      ]
+    },
+    {
+      "id": "endo",
+      "label": "Endocrine / Metabolic",
+      "symptoms": [
+        { "id": "hyperglycemia", "label": "High blood sugar", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "hypoglycemia", "label": "Low blood sugar", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "thyroid_swelling", "label": "Thyroid swelling", "dept": "Internal", "default_triage": "Routine" }
+      ]
+    },
+    {
+      "id": "chest",
+      "label": "Chest / Heart",
+      "symptoms": [
+        { "id": "chest_pain",   "label": "Chest pain / pressure / tightness", "dept": "Cardiology", "default_triage": "Urgent" },
+        { "id": "palpitations", "label": "Palpitations / fast or irregular heartbeat", "dept": "Cardiology", "default_triage": "Routine" },
+        { "id": "syncope",      "label": "Fainting / near-fainting", "dept": "Cardiology", "default_triage": "Urgent" },
+        { "id": "leg_swelling", "label": "Leg swelling (possible heart failure)", "dept": "Cardiology", "default_triage": "Routine" }
+      ]
+    },
+
+    {
+      "id": "general",
+      "label": "General / Systemic",
+      "symptoms": [
+        { "id": "fever_unknown", "label": "Fever (unknown source)", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "fatigue", "label": "Fatigue", "dept": "Internal", "default_triage": "Routine" },
+        { "id": "weight_loss_unintentional", "label": "Unintentional weight loss", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "dehydration", "label": "Dehydration", "dept": "Internal", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "breathing",
+      "label": "Breathing / Lungs",
+      "symptoms": [
+        { "id": "short_breath", "label": "Shortness of breath / breathing trouble", "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "cough",        "label": "Cough (dry or productive)",              "dept": "Pulmonology", "default_triage": "Routine" },
+        { "id": "wheeze",       "label": "Wheezing / asthma flare",                 "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "hemoptysis",   "label": "Coughing up blood",                       "dept": "Pulmonology", "default_triage": "Urgent" },
+        { "id": "low_spo2",     "label": "Low oxygen (SpO2 ≤ 92%) if known",        "dept": "Pulmonology", "default_triage": "Emergency" }
+      ]
+    },
+    {
+      "id": "env",
+      "label": "Environmental",
+      "symptoms": [
+        { "id": "heat_stroke", "label": "Heat illness / heat stroke signs", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "hypothermia", "label": "Hypothermia", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "chemical_exposure", "label": "Chemical exposure (non-eye)", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "carbon_monoxide", "label": "Carbon monoxide exposure", "dept": "Internal", "default_triage": "Emergency" }
+      ]
+    },
+    {
+      "id": "mh",
+      "label": "Mental Health",
+      "symptoms": [
+        { "id": "suicidal_ideation", "label": "Suicidal thoughts / intent", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "homicidal_ideation", "label": "Harm to others", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "psychosis_acute", "label": "Acute psychosis", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "anxiety_panic", "label": "Anxiety / panic", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "depression_moderate", "label": "Depression (moderate)", "dept": "Internal", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "peds",
+      "label": "Pediatrics",
+      "symptoms": [
+        { "id": "infant_fever_high", "label": "Infant with high fever", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "dehydration_child", "label": "Child dehydration", "dept": "Internal", "default_triage": "Urgent" },
+        { "id": "rash_nonblanching", "label": "Non-blanching rash (petechiae/purpura)", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "croup", "label": "Barking cough / croup", "dept": "Pulmonology", "default_triage": "Urgent" }
+      ]
+    },
+    {
+      "id": "trauma",
+      "label": "Trauma / Accidents",
+      "symptoms": [
+        { "id": "rtc", "label": "Road traffic collision", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "fall_height", "label": "Fall from height", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "penetrating_injury", "label": "Penetrating injury", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "severe_bleeding", "label": "Severe bleeding", "dept": "Internal", "default_triage": "Emergency" },
+        { "id": "smoke_inhalation", "label": "Smoke inhalation", "dept": "Pulmonology", "default_triage": "Emergency" },
+        { "id": "head_injury_loc", "label": "Head injury with loss of consciousness", "dept": "Neurology", "default_triage": "Emergency" },
+        { "id": "spinal_injury_suspected", "label": "Possible spinal injury", "dept": "Neurology", "default_triage": "Emergency" },
+        { "id": "overdose_suspected", "label": "Drug overdose suspected", "dept": "Internal", "default_triage": "Emergency" }
+      ]
+    }
+  ],
+  "hard_red_flags": [
+    { "require": ["short_breath", "low_spo2"], "dept": "Pulmonology", "why": "shortness of breath with low SpO2" },
+    { "require_any": ["stroke_signs", "seizure", "head_injury_loc"], "dept": "Neurology", "why": "acute neuro red flag" },
+    { "require_any": ["allergic_swelling"], "dept": "Internal", "why": "possible anaphylaxis" },
+    { "require_any": ["vomiting_blood", "black_stools", "severe_bleeding"], "dept": "Gastroenterology", "why": "active bleeding" },
+    { "require_any": ["rtc", "penetrating_injury", "fall_height", "spinal_injury_suspected"], "dept": "Internal", "why": "major trauma" },
+    { "require_any": ["pregnancy_bleeding", "pregnancy_abdominal_pain"], "dept": "Internal", "why": "pregnancy with bleeding/pain" },
+    { "require_any": ["chemical_eye", "vision_loss"], "dept": "Ophthalmology", "why": "sight-threatening eye emergency" },
+    { "require_any": ["hypoglycemia"], "dept": "Internal", "why": "dangerously low blood sugar" },
+    { "require_any": ["carbon_monoxide"], "dept": "Internal", "why": "carbon monoxide exposure" },
+    { "require_any": ["suicidal_ideation", "homicidal_ideation", "psychosis_acute"], "dept": "Internal", "why": "acute mental health crisis" }
+  ]
+}
